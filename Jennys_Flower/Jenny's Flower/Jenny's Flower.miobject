@@ -1,0 +1,217 @@
+{
+	"format": 33,
+	"created_in": "2.0 Pre-release 4",
+	"templates": [
+		{
+			"id": "9SS12MU6871L9640",
+			"type": "item",
+			"name": "",
+			"item": {
+				"tex": "787R6P67S0V83ME5",
+				"slot": 67,
+				"3d": true,
+				"face_camera": false,
+				"bounce": false,
+				"spin": false
+			}
+		},
+		{
+			"id": "0BWBYH1B5XM9A64B",
+			"type": "item",
+			"name": "",
+			"item": {
+				"tex": "450KFN6QHAFJIWH5",
+				"slot": 67,
+				"3d": true,
+				"face_camera": false,
+				"bounce": false,
+				"spin": false
+			}
+		}
+	],
+	"timelines": [
+		{
+			"id": "B2ANP93DBU519AIT",
+			"type": "item",
+			"name": "Pistil",
+			"temp": "0BWBYH1B5XM9A64B",
+			"color": "#804D00",
+			"hide": false,
+			"lock": false,
+			"depth": 0,
+			"default_values": {
+				"POS_X": 8.22881,
+				"POS_Y": 6.10371,
+				"POS_Z": 0.03237
+			},
+			"keyframes": {
+				"0": {
+					"POS_X": 0,
+					"POS_Y": -1,
+					"POS_Z": 0
+				}
+			},
+			"parent": "9265S30ZYBM8K8IW",
+			"parent_tree_index": 1,
+			"lock_bend": true,
+			"tree_extend": false,
+			"inherit": {
+				"position": true,
+				"rotation": true,
+				"scale": true,
+				"alpha": false,
+				"color": false,
+				"texture": false,
+				"visibility": true,
+				"bend": false,
+				"rot_point": false,
+				"glow_color": true,
+				"select": false
+			},
+			"scale_resize": true,
+			"rot_point_custom": true,
+			"rot_point": [ 8, 8, 0.5 ],
+			"backfaces": false,
+			"texture_blur": false,
+			"texture_filtering": false,
+			"shadows": true,
+			"ssao": true,
+			"glow": false,
+			"glow_texture": true,
+			"only_render_glow": false,
+			"fog": true,
+			"hq_hiding": false,
+			"lq_hiding": false,
+			"foliage_tint": false,
+			"bleed_light": false,
+			"blend_mode": "normal"
+		},
+		{
+			"id": "4D5VY7BLN39T01BR",
+			"type": "item",
+			"name": "Pistil",
+			"temp": "0BWBYH1B5XM9A64B",
+			"color": "#804D00",
+			"hide": false,
+			"lock": false,
+			"depth": 0,
+			"default_values": {
+				"POS_X": 8.22881,
+				"POS_Y": 6.10371,
+				"POS_Z": 0.03237
+			},
+			"keyframes": {
+				"0": {
+					"POS_X": 0,
+					"POS_Y": 1,
+					"POS_Z": 0
+				}
+			},
+			"parent": "9265S30ZYBM8K8IW",
+			"parent_tree_index": 0,
+			"lock_bend": true,
+			"tree_extend": false,
+			"inherit": {
+				"position": true,
+				"rotation": true,
+				"scale": true,
+				"alpha": false,
+				"color": false,
+				"texture": false,
+				"visibility": true,
+				"bend": false,
+				"rot_point": false,
+				"glow_color": true,
+				"select": false
+			},
+			"scale_resize": true,
+			"rot_point_custom": true,
+			"rot_point": [ 8, 8, 0.5 ],
+			"backfaces": false,
+			"texture_blur": false,
+			"texture_filtering": false,
+			"shadows": true,
+			"ssao": true,
+			"glow": false,
+			"glow_texture": true,
+			"only_render_glow": false,
+			"fog": true,
+			"hq_hiding": false,
+			"lq_hiding": false,
+			"foliage_tint": false,
+			"bleed_light": false,
+			"blend_mode": "normal"
+		},
+		{
+			"id": "9265S30ZYBM8K8IW",
+			"type": "item",
+			"name": "Jenny's Flower",
+			"temp": "9SS12MU6871L9640",
+			"color": "#80004D",
+			"hide": false,
+			"lock": false,
+			"depth": 0,
+			"default_values": {
+				"POS_X": 1.32484,
+				"POS_Y": 7.8216,
+				"POS_Z": 0.0659
+			},
+			"keyframes": {
+				"0": {
+					"POS_X": 0,
+					"POS_Y": 0,
+					"POS_Z": 8,
+					"SCA_X": 0.2,
+					"SCA_Y": 0.2,
+					"SCA_Z": 0.2
+				}
+			},
+			"parent": "root",
+			"parent_tree_index": 33,
+			"lock_bend": true,
+			"tree_extend": false,
+			"inherit": {
+				"position": true,
+				"rotation": true,
+				"scale": true,
+				"alpha": false,
+				"color": false,
+				"texture": false,
+				"visibility": true,
+				"bend": false,
+				"rot_point": false,
+				"glow_color": true,
+				"select": false
+			},
+			"scale_resize": true,
+			"rot_point_custom": true,
+			"rot_point": [ 8, 8, 0.5 ],
+			"backfaces": false,
+			"texture_blur": false,
+			"texture_filtering": false,
+			"shadows": true,
+			"ssao": true,
+			"glow": false,
+			"glow_texture": true,
+			"only_render_glow": false,
+			"fog": true,
+			"hq_hiding": false,
+			"lq_hiding": false,
+			"foliage_tint": false,
+			"bleed_light": false,
+			"blend_mode": "normal"
+		}
+	],
+	"resources": [
+		{
+			"id": "787R6P67S0V83ME5",
+			"type": "texture",
+			"filename": "flower.png"
+		},
+		{
+			"id": "450KFN6QHAFJIWH5",
+			"type": "texture",
+			"filename": "flower middle.png"
+		}
+	]
+}
