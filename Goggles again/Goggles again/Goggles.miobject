@@ -1,0 +1,136 @@
+{
+	"format": 34,
+	"created_in": "2.0.0",
+	"templates": [
+		{
+			"id": "Y76W9NQ8RRJ9XL85",
+			"type": "model",
+			"name": "",
+			"model": "GAE68O50A1CK5P60",
+			"model_tex": "null",
+			"model_tex_material": "default",
+			"model_tex_normal": "default"
+		}
+	],
+	"timelines": [
+		{
+			"id": "VA52508D42SDOVWD",
+			"type": "model",
+			"name": "",
+			"temp": "Y76W9NQ8RRJ9XL85",
+			"color_tag": "null",
+			"hide": false,
+			"lock": false,
+			"ghost": false,
+			"depth": 0,
+			"parts": [
+				"07CT56HTYH2MFUC3"
+			],
+			"default_values": {
+			},
+			"keyframes": {
+				"0": {
+					"POS_X": 17.14518,
+					"POS_Y": 0.0464,
+					"POS_Z": 4.54767,
+					"ROT_X": -4.20845
+				}
+			},
+			"parent": "root",
+			"parent_tree_index": 0,
+			"lock_bend": true,
+			"tree_extend": false,
+			"inherit": {
+				"position": true,
+				"rotation": true,
+				"scale": true,
+				"alpha": false,
+				"color": false,
+				"texture": false,
+				"surface": true,
+				"subsurface": true,
+				"visibility": true,
+				"bend": false,
+				"rot_point": false,
+				"glow_color": true,
+				"select": false
+			},
+			"scale_resize": true,
+			"rot_point_custom": false,
+			"rot_point": [ 0, 0, 0 ],
+			"backfaces": false,
+			"texture_blur": false,
+			"texture_filtering": false,
+			"shadows": true,
+			"ssao": true,
+			"glow": false,
+			"glow_texture": true,
+			"only_render_glow": false,
+			"fog": true,
+			"hq_hiding": false,
+			"lq_hiding": false,
+			"blend_mode": "normal",
+			"alpha_mode": 0
+		},
+		{
+			"id": "07CT56HTYH2MFUC3",
+			"type": "bodypart",
+			"name": "",
+			"temp": "Y76W9NQ8RRJ9XL85",
+			"color_tag": "null",
+			"hide": false,
+			"lock": false,
+			"ghost": false,
+			"depth": 0,
+			"model_part_name": "Goggles",
+			"part_of": "VA52508D42SDOVWD",
+			"default_values": {
+			},
+			"keyframes": {
+			},
+			"parent": "VA52508D42SDOVWD",
+			"parent_tree_index": 0,
+			"lock_bend": true,
+			"tree_extend": false,
+			"inherit": {
+				"position": true,
+				"rotation": true,
+				"scale": true,
+				"alpha": true,
+				"color": true,
+				"texture": true,
+				"surface": true,
+				"subsurface": true,
+				"visibility": true,
+				"bend": false,
+				"rot_point": true,
+				"glow_color": true,
+				"select": false
+			},
+			"scale_resize": false,
+			"rot_point_custom": false,
+			"rot_point": [ 0, 0, 0 ],
+			"backfaces": false,
+			"texture_blur": false,
+			"texture_filtering": false,
+			"shadows": true,
+			"ssao": true,
+			"glow": false,
+			"glow_texture": true,
+			"only_render_glow": false,
+			"fog": true,
+			"hq_hiding": false,
+			"lq_hiding": false,
+			"blend_mode": "normal",
+			"alpha_mode": 0
+		}
+	],
+	"resources": [
+		{
+			"id": "GAE68O50A1CK5P60",
+			"type": "model",
+			"filename": "Goggles.mimodel",
+			"material_format": 2
+		}
+	]
+}

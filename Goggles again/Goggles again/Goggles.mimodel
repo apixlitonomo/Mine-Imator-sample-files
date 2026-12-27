@@ -1,0 +1,71 @@
+{
+	"name": "Goggles",
+	"texture": "Goggles sheet.png",
+	"texture_size": [ 256, 256 ],
+	"parts": [
+		{
+			"name": "Goggles",
+			"position": [ 0, -7, 0 ],
+			"shapes": [
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 9, 2, 0 ],
+					"uv": [ 3, 7 ],
+					"position": [ -4, 7, -4.5 ],
+					"rotation": [ 0, -90, 0 ],
+					"scale": [ 0.9445, 1, 0.5 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 9, 2, 0 ],
+					"uv": [ 20, 7 ],
+					"position": [ 4, 7, 4 ],
+					"rotation": [ 0, 90, 0 ],
+					"scale": [ 0.9445, 1, 0.5 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 8, 4, 0 ],
+					"uv": [ 52, 5 ],
+					"position": [ -4.8, 6.2, 4 ],
+					"scale": [ 1.2, 1.2, 0.8 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 8, 4, 0 ],
+					"uv": [ 68, 5 ],
+					"position": [ -4.8, 6.2, 4 ],
+					"scale": [ 1.2, 1.2, 0.4 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 8, 1, 0 ],
+					"uv": [ 36, 8 ],
+					"position": [ 4, 7, -4 ],
+					"rotation": [ 0, 180, 0 ],
+					"scale": [ 1, 1, 0.5 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ 0, 0, 0 ],
+					"to": [ 2, 1, 0 ],
+					"uv": [ 39, 8 ],
+					"position": [ 1, 7, -4.5 ],
+					"rotation": [ 0, 180, 0 ],
+					"scale": [ 1, 1, 0.2 ],
+					"3d": true
+				}
+			]
+		}
+	]
+}
