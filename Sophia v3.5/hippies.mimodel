@@ -1,0 +1,92 @@
+{
+	"name": "Female Thick",
+	"texture": "Blank Skin.png",
+	"texture_size": [ 64, 64 ],
+	"parts": [
+		{
+			"name": "Hippies",
+			"texture": "Blank Skin.png",
+			"texture_size": [ 64, 64 ],
+			"position": [ 0, 0, 0 ],
+			"scale": [ 1.0992, 1, 1 ],
+			"lock_bend": 0,
+			"shapes": [
+				{
+					"type": "block",
+					"description": "torsobL2",
+					"from": [ 0, 0, -2 ],
+					"to": [ 1, 1, 2 ],
+					"uv": [ 14, 44 ],
+					"position": [ -4.3664, 1.966, 0 ],
+					"rotation": [ 0, 0, -30 ],
+					"scale": [ 1, 1.2516, 1 ]
+				},
+				{
+					"type": "block",
+					"description": "torsobL1",
+					"from": [ 0, 0, -2 ],
+					"to": [ 1, 1, 2 ],
+					"uv": [ 4, 44 ],
+					"position": [ -4.5971, 1, 0 ],
+					"rotation": [ 0, 0, -15 ]
+				},
+				{
+					"type": "block",
+					"description": "torsobR3",
+					"from": [ -1, 0, -2 ],
+					"to": [ 0, 1, 2 ],
+					"uv": [ 35, 44 ],
+					"position": [ 4.0023, 2.6775, 0 ],
+					"rotation": [ 0, 0, 31.7398 ],
+					"scale": [ 1, 2.4396, 1 ]
+				},
+				{
+					"type": "block",
+					"description": "torsobR2",
+					"from": [ -1, 0, -2 ],
+					"to": [ 0, 1, 2 ],
+					"uv": [ 45, 44 ],
+					"position": [ 4.369, 1.966, 0 ],
+					"rotation": [ 0, 0, 30 ],
+					"scale": [ 1, 1.1543, 1 ]
+				},
+				{
+					"type": "block",
+					"description": "torsobR1",
+					"from": [ -1, 0, -2 ],
+					"to": [ 0, 1, 2 ],
+					"uv": [ 55, 44 ],
+					"position": [ 4.605, 1, 0 ],
+					"rotation": [ 0, 0, 15 ]
+				},
+				{
+					"type": "block",
+					"description": "torsob1",
+					"from": [ -4, 0, -2 ],
+					"to": [ 4, 1, 2 ],
+					"uv": [ 37, 14 ],
+					"scale": [ 1.15, 1, 1 ]
+				},
+				{
+					"type": "block",
+					"description": "torsob1_2",
+					"from": [ -4, 0, -2 ],
+					"to": [ 4, 1, 2 ],
+					"uv": [ 37, 14 ],
+					"position": [ 0, 0.8789, 0 ],
+					"scale": [ 0.9701, 1.8097, 1 ]
+				},
+				{
+					"type": "block",
+					"description": "torsobL3",
+					"from": [ 0, 0, -2 ],
+					"to": [ 1, 1, 2 ],
+					"uv": [ 24, 44 ],
+					"position": [ -4.0195, 2.639, 0 ],
+					"rotation": [ 0, 0, -30.5364 ],
+					"scale": [ 1, 2.5717, 1 ]
+				}
+			]
+		}
+	]
+}

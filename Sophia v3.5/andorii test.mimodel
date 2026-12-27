@@ -1,0 +1,1251 @@
+{
+	"name": "Hexical Brine's Female",
+	"texture": "SkinTemplate.png",
+	"texture_size": [ 64, 64 ],
+	"parts": [
+		{
+			"name": "rotate",
+			"texture": "pmcskin3d-steve.png",
+			"texture_size": [ 64, 64 ],
+			"texture_scale": 4,
+			"position": [ 0, 13, 0 ],
+			"parts": [
+				{
+					"name": "torso bottom",
+					"position": [ 0, -1, 0 ],
+					"bend": {
+						"offset": 3.75,
+						"size": 0.5,
+						"part": "upper",
+						"axis": [ "x", "y", "z" ]
+					},
+					"shapes": [
+						{
+							"type": "plane",
+							"from": [ -3, 0, 2 ],
+							"to": [ 3, 4, 2 ],
+							"uv": [ 21, 28 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -2, 3, 3 ],
+							"to": [ 2, 4, 3 ],
+							"uv": [ 28, 28 ],
+							"rotation": [ 0, 90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -2, 3, 3 ],
+							"to": [ 2, 4, 3 ],
+							"uv": [ 16, 28 ],
+							"rotation": [ 0, -90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -3, 0, 2 ],
+							"to": [ 3, 4, 2 ],
+							"uv": [ 33, 28 ],
+							"rotation": [ 0, 180, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -4, -2, 0 ],
+							"to": [ 4, 2, 0 ],
+							"uv": [ 28, 16 ],
+							"rotation": [ 90, 0, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -4, 0, 2 ],
+							"to": [ 4, 1, 2 ],
+							"uv": [ 20, 31 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2",
+							"from": [ -2, 0, 4 ],
+							"to": [ 2, 1, 4 ],
+							"uv": [ 16, 31 ],
+							"rotation": [ 0, -90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -4, 0, 2 ],
+							"to": [ 4, 1, 2 ],
+							"uv": [ 32, 31 ],
+							"rotation": [ 0, 180, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -2, 0, 4 ],
+							"to": [ 2, 1, 4 ],
+							"uv": [ 28, 31 ],
+							"rotation": [ 0, 90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 16, 30 ],
+							"position": [ -4, 1, 0 ],
+							"rotation": [ -15, -90, 0 ],
+							"scale": [ 0.999, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2",
+							"from": [ 0, 0, 2 ],
+							"to": [ 1, 1, 2 ],
+							"uv": [ 20, 30 ],
+							"position": [ -4, 1, 0 ],
+							"rotation": [ 0, 0, -15 ],
+							"scale": [ 1, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2",
+							"from": [ 0, 0, -2 ],
+							"to": [ 1, 1, -2 ],
+							"uv": [ 39, 30 ],
+							"position": [ -4, 1, 0 ],
+							"rotation": [ 0, 0, -15 ],
+							"scale": [ 1, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 16, 29 ],
+							"position": [ -3.6777, 2.189, 0 ],
+							"rotation": [ -30, -90, 0 ],
+							"scale": [ 0.998, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2",
+							"from": [ 0, 0, 2 ],
+							"to": [ 1, 1, 2 ],
+							"uv": [ 20, 29 ],
+							"position": [ -3.6777, 2.189, 0 ],
+							"rotation": [ 0, 0, -30 ],
+							"scale": [ 1, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2",
+							"from": [ 0, 0, -2 ],
+							"to": [ 1, 1, -2 ],
+							"uv": [ 39, 29 ],
+							"position": [ -3.6777, 2.189, 0 ],
+							"rotation": [ 0, 0, -30 ],
+							"scale": [ 1, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 16, 28 ],
+							"position": [ -3.2162, 2.9373, 0 ],
+							"rotation": [ -19, -90, 0 ],
+							"scale": [ 0.997, 0.6747, 0.997 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2",
+							"from": [ 0, 0, 2 ],
+							"to": [ 1, 1, 2 ],
+							"uv": [ 20, 28 ],
+							"position": [ -3.2162, 2.9373, 0 ],
+							"rotation": [ 0, 0, -19 ],
+							"scale": [ 1, 0.6747, 0.997 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2_2",
+							"from": [ 0, 0, -2 ],
+							"to": [ 1, 1, -2 ],
+							"uv": [ 39, 28 ],
+							"position": [ -3.2162, 2.9373, 0 ],
+							"rotation": [ 0, 0, -19 ],
+							"scale": [ 1, 0.6747, 0.997 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 28, 30 ],
+							"position": [ 4, 1, 0 ],
+							"rotation": [ 15, -90, 0 ],
+							"scale": [ 0.999, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2",
+							"from": [ -1, 0, 2 ],
+							"to": [ 0, 1, 2 ],
+							"uv": [ 27, 30 ],
+							"position": [ 4, 1, 0 ],
+							"rotation": [ 0, 0, 15 ],
+							"scale": [ 1, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2",
+							"from": [ -1, 0, -2 ],
+							"to": [ 0, 1, -2 ],
+							"uv": [ 32, 30 ],
+							"position": [ 4, 1, 0 ],
+							"rotation": [ 0, 0, 15 ],
+							"scale": [ 1, 1.2299, 0.999 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 28, 29 ],
+							"position": [ 3.6777, 2.189, 0 ],
+							"rotation": [ 30, -90, 0 ],
+							"scale": [ 0.998, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2",
+							"from": [ -1, 0, 2 ],
+							"to": [ 0, 1, 2 ],
+							"uv": [ 27, 29 ],
+							"position": [ 3.6777, 2.189, 0 ],
+							"rotation": [ 0, 0, 30 ],
+							"scale": [ 1, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2_2",
+							"from": [ -1, 0, -2 ],
+							"to": [ 0, 1, -2 ],
+							"uv": [ 32, 29 ],
+							"position": [ 3.6777, 2.189, 0 ],
+							"rotation": [ 0, 0, 30 ],
+							"scale": [ 1, 1.038, 0.998 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2",
+							"from": [ -2, 0, 0 ],
+							"to": [ 2, 1, 0 ],
+							"uv": [ 28, 28 ],
+							"position": [ 3.2162, 2.9373, 0 ],
+							"rotation": [ 19, -90, 0 ],
+							"scale": [ 0.997, 0.6747, 0.997 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2_2",
+							"from": [ -1, 0, 2 ],
+							"to": [ 0, 1, 2 ],
+							"uv": [ 27, 28 ],
+							"position": [ 3.2162, 2.9373, 0 ],
+							"rotation": [ 0, 0, 19 ],
+							"scale": [ 1, 0.6747, 0.997 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2_2_2_2_2_2",
+							"from": [ -1, 0, -2 ],
+							"to": [ 0, 1, -2 ],
+							"uv": [ 32, 28 ],
+							"position": [ 3.2162, 2.9373, 0 ],
+							"rotation": [ 0, 0, 19 ],
+							"scale": [ 1, 0.6747, 0.997 ]
+						}
+					],
+					"parts": [
+						{
+							"name": "torso middle",
+							"position": [ 0, 4, 0 ],
+							"bend": {
+								"offset": 2,
+								"part": "upper",
+								"axis": [ "x", "y", "z" ]
+							},
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -3, 0, 2 ],
+									"to": [ 3, 4, 2 ],
+									"uv": [ 21, 24 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2",
+									"from": [ -3, 0, -2 ],
+									"to": [ 3, 4, -2 ],
+									"uv": [ 33, 24 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2",
+									"from": [ -2, 0, 3 ],
+									"to": [ 2, 4, 3 ],
+									"uv": [ 28, 24 ],
+									"rotation": [ 0, 90, 0 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2",
+									"from": [ -2, 0, 3 ],
+									"to": [ 2, 4, 3 ],
+									"uv": [ 16, 24 ],
+									"rotation": [ 0, -90, 0 ]
+								}
+							],
+							"parts": [
+								{
+									"name": "torso top",
+									"position": [ 0, 4, 0 ],
+									"bend": {
+										"offset": 0.25,
+										"size": 0.5,
+										"part": "upper",
+										"axis": [ "x", "y", "z" ]
+									},
+									"shapes": [
+										{
+											"type": "block",
+											"from": [ -3, 4, -2 ],
+											"to": [ 3, 4, 2 ],
+											"uv": [ 21, 20 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2",
+											"from": [ -7, 3, 2 ],
+											"to": [ -6, 4, 2 ],
+											"uv": [ 20, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ 6, 3, 2 ],
+											"to": [ 7, 4, 2 ],
+											"uv": [ 27, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2",
+											"from": [ 6, 3, -2 ],
+											"to": [ 7, 4, -2 ],
+											"uv": [ 32, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ -7, 3, -2 ],
+											"to": [ -6, 4, -2 ],
+											"uv": [ 39, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "block",
+											"description": "_2",
+											"from": [ -7, 4, -2 ],
+											"to": [ -6, 4, 2 ],
+											"uv": [ 20, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "block",
+											"description": "_2_2",
+											"from": [ 6, 4, -2 ],
+											"to": [ 7, 4, 2 ],
+											"uv": [ 27, 20 ],
+											"scale": [ 0.5, 1, 1 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2",
+											"from": [ -2, 3, 3.5 ],
+											"to": [ 2, 4, 3.5 ],
+											"uv": [ 16, 20 ],
+											"rotation": [ 0, -90, 0 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ -2, 3, 3.5 ],
+											"to": [ 2, 4, 3.5 ],
+											"uv": [ 28, 20 ],
+											"rotation": [ 0, 90, 0 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ -2, 0, 3 ],
+											"to": [ 2, 1, 3 ],
+											"uv": [ 16, 23 ],
+											"rotation": [ 0, -90, 0 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2",
+											"from": [ -2, 0, 3 ],
+											"to": [ 2, 1, 3 ],
+											"uv": [ 28, 23 ],
+											"rotation": [ 0, 90, 0 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2",
+											"from": [ -3, 0, -2 ],
+											"to": [ 3, 4, -2 ],
+											"uv": [ 33, 20 ]
+										},
+										{
+											"type": "plane",
+											"from": [ -3, 0, 2 ],
+											"to": [ 3, 4, 2 ],
+											"uv": [ 21, 20 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2",
+											"from": [ -2, 2.2, 3.11 ],
+											"to": [ 2, 3.2, 3.11 ],
+											"uv": [ 16, 21 ],
+											"rotation": [ 7, -90, 0 ],
+											"scale": [ 0.999, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ -3.11, 2.2, 2 ],
+											"to": [ -2.11, 3.2, 2 ],
+											"uv": [ 20, 21 ],
+											"rotation": [ 0, 0, 7 ],
+											"scale": [ 1, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2",
+											"from": [ -3.11, 2.2, -2 ],
+											"to": [ -2.11, 3.2, -2 ],
+											"uv": [ 39, 21 ],
+											"rotation": [ 0, 0, 7 ],
+											"scale": [ 1, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2",
+											"from": [ -2, 1.86, 2.424 ],
+											"to": [ 2, 2.86, 2.424 ],
+											"uv": [ 16, 22 ],
+											"rotation": [ 21.5, -90, 0 ],
+											"scale": [ 0.999, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2_2",
+											"from": [ -2.424, 1.86, 2 ],
+											"to": [ -1.424, 2.86, 2 ],
+											"uv": [ 20, 22 ],
+											"rotation": [ 0, 0, 21.5 ],
+											"scale": [ 1, 1.066, 0.9985 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2_2_2",
+											"from": [ -2.424, 1.86, -2 ],
+											"to": [ -1.424, 2.86, -2 ],
+											"uv": [ 39, 22 ],
+											"rotation": [ 0, 0, 21.5 ],
+											"scale": [ 1, 1.066, 0.9985 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2",
+											"from": [ -2, 2.2, -3.11 ],
+											"to": [ 2, 3.2, -3.11 ],
+											"uv": [ 28, 21 ],
+											"rotation": [ -7, -90, 0 ],
+											"scale": [ 0.999, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2",
+											"from": [ 2.11, 2.2, 2 ],
+											"to": [ 3.11, 3.2, 2 ],
+											"uv": [ 27, 21 ],
+											"rotation": [ 0, 0, -7 ],
+											"scale": [ 1, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2",
+											"from": [ 2.11, 2.2, -2 ],
+											"to": [ 3.11, 3.2, -2 ],
+											"uv": [ 32, 21 ],
+											"rotation": [ 0, 0, -7 ],
+											"scale": [ 1, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2_2",
+											"from": [ -2, 1.86, -2.424 ],
+											"to": [ 2, 2.86, -2.424 ],
+											"uv": [ 28, 22 ],
+											"rotation": [ -21.5, -90, 0 ],
+											"scale": [ 0.999, 1.066, 0.999 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2_2_2",
+											"from": [ 1.424, 1.86, 2 ],
+											"to": [ 2.424, 2.86, 2 ],
+											"uv": [ 27, 22 ],
+											"rotation": [ 0, 0, -21.5 ],
+											"scale": [ 1, 1.066, 0.9985 ]
+										},
+										{
+											"type": "plane",
+											"description": "_2_2_2_2_2_2_2",
+											"from": [ 1.424, 1.86, -2 ],
+											"to": [ 2.424, 2.86, -2 ],
+											"uv": [ 32, 22 ],
+											"rotation": [ 0, 0, -21.5 ],
+											"scale": [ 1, 1.066, 0.9985 ]
+										}
+									],
+									"parts": [
+										{
+											"name": "Neck",
+											"position": [ 0, 2.875, 0 ],
+											"bend": {
+												"offset": 1.25,
+												"size": 2.5,
+												"part": "upper",
+												"axis": [ "x", "y", "z" ]
+											},
+											"shapes": [
+												{
+													"type": "plane",
+													"from": [ -1, 0, 1 ],
+													"to": [ 1, 2, 1 ],
+													"uv": [ 19, 3 ],
+													"scale": [ 1.25, 1.25, 1.25 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2",
+													"from": [ -1, 0, 1 ],
+													"to": [ 1, 2, 1 ],
+													"uv": [ 19, 3 ],
+													"rotation": [ 0, 90, 0 ],
+													"scale": [ 1.25, 1.25, 1.25 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2",
+													"from": [ -1, 0, 1 ],
+													"to": [ 1, 2, 1 ],
+													"uv": [ 19, 3 ],
+													"rotation": [ 0, 180, 0 ],
+													"scale": [ 1.25, 1.25, 1.25 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2_2",
+													"from": [ -1, 0, 1 ],
+													"to": [ 1, 2, 1 ],
+													"uv": [ 19, 3 ],
+													"rotation": [ 0, -90, 0 ],
+													"scale": [ 1.25, 1.25, 1.25 ]
+												}
+											],
+											"parts": [
+												{
+													"name": "Head",
+													"position": [ 0, 1.625, 0 ],
+													"shapes": [
+														{
+															"type": "block",
+															"from": [ -4, 0, -4 ],
+															"to": [ 4, 8, 4 ],
+															"uv": [ 8, 8 ]
+														},
+														{
+															"type": "plane",
+															"description": "_2",
+															"from": [ -4, -4, 7.5 ],
+															"to": [ 4, 4, 7.5 ],
+															"uv": [ 48, 8 ],
+															"position": [ 0, 4, 0 ],
+															"rotation": [ 0, 90, 0 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2",
+															"from": [ -4, -4, 7.5 ],
+															"to": [ 4, 4, 7.5 ],
+															"uv": [ 56, 8 ],
+															"position": [ 0, 4, 0 ],
+															"rotation": [ 0, 180, 0 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2",
+															"from": [ -4, -4, 7.5 ],
+															"to": [ 4, 4, 7.5 ],
+															"uv": [ 32, 8 ],
+															"position": [ 0, 4, 0 ],
+															"rotation": [ 0, -90, 0 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2",
+															"from": [ -2, -3, 7.5 ],
+															"to": [ 2, 3, 7.5 ],
+															"uv": [ 39, 11 ],
+															"position": [ 0.09839, 0.1121, 1.91019 ],
+															"rotation": [ 0, -90, 7 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2",
+															"from": [ -2, -3, 7.5 ],
+															"to": [ 2, 3, 7.5 ],
+															"uv": [ 39, 11 ],
+															"position": [ 7.89682, 0.1121, 1.89511 ],
+															"rotation": [ 0, -90, 7.3 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2_2",
+															"from": [ -4, -4, 7.5 ],
+															"to": [ 4, 4, 7.5 ],
+															"uv": [ 40, 0 ],
+															"position": [ 0, 4, 0 ],
+															"rotation": [ -90, 0, 0 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2_2_2",
+															"from": [ -4, -4, -8.5 ],
+															"to": [ 4, 4, -8.5 ],
+															"uv": [ 48, 0 ],
+															"position": [ 0, 4, 0 ],
+															"rotation": [ -90, 0, 0 ],
+															"scale": [ 1.0605, 1.0605, 0.5 ],
+															"3d": true
+														}
+													],
+													"parts": [
+														{
+															"name": "Front Hair",
+															"position": [ 0, 5.62898, 4 ],
+															"bend": {
+																"offset": 0,
+																"size": 8.484,
+																"part": "lower",
+																"axis": [ "x", "y", "z" ]
+															},
+															"shapes": [
+																{
+																	"type": "plane",
+																	"from": [ -2, -3, -0.5 ],
+																	"to": [ 2, 3, -0.5 ],
+																	"uv": [ 40, 8 ],
+																	"position": [ -2.2, -0.8, 0 ],
+																	"rotation": [ 0, 0, -4.6 ],
+																	"scale": [ 1.0605, 1.0605, 0.5 ],
+																	"3d": true
+																},
+																{
+																	"type": "plane",
+																	"from": [ -1.5, -3, -0.5 ],
+																	"to": [ 1.5, 3, -0.5 ],
+																	"uv": [ 44, 8 ],
+																	"position": [ 1.5, -0.8, 0 ],
+																	"rotation": [ 0, 0, 2.6 ],
+																	"scale": [ 1.0605, 1.0605, 0.5 ],
+																	"3d": true
+																},
+																{
+																	"type": "plane",
+																	"from": [ -0.5, -3, -0.5 ],
+																	"to": [ 0.5, 3, -0.5 ],
+																	"uv": [ 47, 8 ],
+																	"position": [ 3.53213, -0.72386, 0 ],
+																	"rotation": [ 0, 0, 1.9 ],
+																	"scale": [ 1.0605, 1.0605, 0.5 ],
+																	"3d": true
+																},
+																{
+																	"type": "plane",
+																	"from": [ -0.5, -3, -0.5 ],
+																	"to": [ 0.5, 3, -0.5 ],
+																	"uv": [ 47, 8 ],
+																	"position": [ 0.07749, -1.10376, 0 ],
+																	"rotation": [ 0, 0, -2 ],
+																	"scale": [ 1.0605, 1.0605, 0.5 ],
+																	"3d": true
+																},
+																{
+																	"type": "plane",
+																	"from": [ -0.5, -1.5, -0.5 ],
+																	"to": [ 0.5, 1.5, -0.5 ],
+																	"uv": [ 47, 8 ],
+																	"position": [ -1.77767, -1.93167, 0 ],
+																	"rotation": [ 0, 0, -2 ],
+																	"scale": [ 1.1605, 1.0605, 0.5 ],
+																	"3d": true
+																},
+																{
+																	"type": "plane",
+																	"from": [ -0.5, -1.5, -0.5 ],
+																	"to": [ 0.5, 1.5, -0.5 ],
+																	"uv": [ 47, 8 ],
+																	"position": [ 2.30831, -1.93167, 0 ],
+																	"rotation": [ 0, 0, 185.4 ],
+																	"scale": [ 1.4605, 1.0605, 0.5 ],
+																	"3d": true
+																}
+															]
+														}
+													]
+												}
+											]
+										},
+										{
+											"name": "right_arm",
+											"position": [ -3.75, 3.25, 0 ],
+											"bend": {
+												"offset": -5.5,
+												"size": 4,
+												"part": "lower",
+												"axis": [ "x", "y", "z" ],
+												"direction_min": [ 0, -180, -180 ],
+												"invert": [ true, false, false ]
+											},
+											"shapes": [
+												{
+													"type": "plane",
+													"description": "_2",
+													"from": [ -3, -2, 0.5 ],
+													"to": [ 1, 2, 0.5 ],
+													"uv": [ 44, 16 ],
+													"rotation": [ -90, 0, 0 ],
+													"scale": [ 0.75, 0.75, 1 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2",
+													"from": [ -3, -8.5, 2 ],
+													"to": [ 1, 0.5, 2 ],
+													"uv": [ 44, 20 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2",
+													"from": [ -2, -8.5, 1 ],
+													"to": [ 2, 0.5, 1 ],
+													"uv": [ 48, 20 ],
+													"rotation": [ 0, 90, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2_2",
+													"from": [ -1, -8.5, 2 ],
+													"to": [ 3, 0.5, 2 ],
+													"uv": [ 52, 20 ],
+													"rotation": [ 0, 180, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2_2_2",
+													"from": [ -2, -8.5, 3 ],
+													"to": [ 2, 0.5, 3 ],
+													"uv": [ 40, 20 ],
+													"rotation": [ 0, -90, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												}
+											],
+											"parts": [
+												{
+													"name": "Wrist__",
+													"position": [ -0.75, -8.5, 0 ],
+													"bend": {
+														"offset": -1,
+														"size": 2,
+														"part": "lower",
+														"axis": [ "x", "y", "z" ]
+													},
+													"shapes": [
+														{
+															"type": "plane",
+															"description": "_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 44, 29 ],
+															"rotation": [ 0, 180, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 48, 29 ],
+															"rotation": [ 0, -90, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 52, 29 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 40, 29 ],
+															"rotation": [ 0, 90, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "block",
+															"description": "_2",
+															"from": [ -2, -2, -2 ],
+															"to": [ 2, -2, 2 ],
+															"uv": [ 48, 20 ],
+															"position": [ 0, -4.5, 0 ],
+															"rotation": [ 180, 0, 0 ],
+															"scale": [ 0.75, 1, 0.75 ]
+														}
+													]
+												}
+											]
+										},
+										{
+											"name": "left_arm",
+											"position": [ 3.75, 3.25, 0 ],
+											"bend": {
+												"offset": -5.5,
+												"size": 4,
+												"part": "lower",
+												"axis": [ "x", "y", "z" ],
+												"direction_min": [ 0, -180, -180 ],
+												"invert": [ true, false, false ]
+											},
+											"shapes": [
+												{
+													"type": "plane",
+													"from": [ -1, -2, 0.5 ],
+													"to": [ 3, 2, 0.5 ],
+													"uv": [ 36, 48 ],
+													"rotation": [ -90, 0, 0 ],
+													"scale": [ 0.75, 0.75, 1 ]
+												},
+												{
+													"type": "plane",
+													"from": [ -1, -8.5, 2 ],
+													"to": [ 3, 0.5, 2 ],
+													"uv": [ 36, 52 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2",
+													"from": [ -2, -8.5, 3 ],
+													"to": [ 2, 0.5, 3 ],
+													"uv": [ 40, 52 ],
+													"rotation": [ 0, 90, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2",
+													"from": [ -3, -8.5, 2 ],
+													"to": [ 1, 0.5, 2 ],
+													"uv": [ 44, 52 ],
+													"rotation": [ 0, 180, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												},
+												{
+													"type": "plane",
+													"description": "_2_2_2",
+													"from": [ -2, -8.5, 1 ],
+													"to": [ 2, 0.5, 1 ],
+													"uv": [ 32, 52 ],
+													"rotation": [ 0, -90, 0 ],
+													"scale": [ 0.75, 1, 0.75 ]
+												}
+											],
+											"parts": [
+												{
+													"name": "Wrist",
+													"position": [ 0.75, -8.5, 0 ],
+													"bend": {
+														"offset": -1,
+														"size": 2,
+														"part": "lower",
+														"axis": [ "x", "y", "z" ]
+													},
+													"shapes": [
+														{
+															"type": "plane",
+															"description": "_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 36, 61 ],
+															"rotation": [ 0, 180, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 40, 61 ],
+															"rotation": [ 0, -90, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 44, 61 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "plane",
+															"description": "_2_2_2_2",
+															"from": [ -2, -2.5, -2 ],
+															"to": [ 2, 0.5, -2 ],
+															"uv": [ 32, 61 ],
+															"rotation": [ 0, 90, 0 ],
+															"scale": [ 0.75, 1, 0.75 ],
+															"texture_mirror": true
+														},
+														{
+															"type": "block",
+															"from": [ -2, -2, -2 ],
+															"to": [ 2, -2, 2 ],
+															"uv": [ 40, 52 ],
+															"position": [ 0, -4.5, 0 ],
+															"rotation": [ 180, 0, 0 ],
+															"scale": [ 0.75, 1, 0.75 ]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "right_leg",
+					"position": [ -2, -1, 0 ],
+					"bend": {
+						"offset": -4.8,
+						"size": 4,
+						"part": "lower",
+						"axis": [ "x", "y", "z" ],
+						"direction_min": [ 0, -180, -180 ]
+					},
+					"shapes": [
+						{
+							"type": "plane",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 4, 20 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 8, 20 ],
+							"rotation": [ 0, 90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 0, 20 ],
+							"rotation": [ 0, -90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 12, 20 ],
+							"rotation": [ 0, 180, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -2, -2, 0 ],
+							"to": [ 2, 2, 0 ],
+							"uv": [ 4, 16 ],
+							"rotation": [ -90, 0, 0 ]
+						}
+					],
+					"parts": [
+						{
+							"name": "ankle",
+							"position": [ 0, -9, 0 ],
+							"bend": {
+								"offset": -1.5,
+								"size": 3,
+								"part": "lower",
+								"axis": [ "x", "y", "z" ]
+							},
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 4, 29 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 8, 29 ],
+									"rotation": [ 0, 90, 0 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 0, 29 ],
+									"rotation": [ 0, -90, 0 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 12, 29 ],
+									"rotation": [ 0, 180, 0 ]
+								},
+								{
+									"type": "block",
+									"from": [ -2, -1.5, -2 ],
+									"to": [ 2, -1.5, 2 ],
+									"uv": [ 8, 20 ],
+									"position": [ 0, -4.5, 0 ],
+									"rotation": [ 180, 0, 0 ]
+								}
+							]
+						},
+						{
+							"name": "New part",
+							"texture": "pmcskin3d-steve.png",
+							"texture_size": [ 64, 64 ],
+							"texture_scale": 4,
+							"position": [ 0.4, -8.15143, 1.97194 ],
+							"rotation": [ 9.1, 90, 0 ],
+							"scale": [ 1.31743, 0.5, 1.33762 ],
+							"bend": {
+								"offset": 0.1,
+								"size": 28.8,
+								"part": "lower",
+								"axis": [ "x", "y", "z" ],
+								"angle": [ -22, 0, 0 ]
+							},
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ 0, -3.5, -2 ],
+									"to": [ 3, 4.5, -2 ],
+									"uv": [ 0, 24 ],
+									"3d": true
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "left_leg",
+					"position": [ 2, -1, 0 ],
+					"bend": {
+						"offset": -4.8,
+						"size": 4,
+						"part": "lower",
+						"axis": [ "x", "y", "z" ],
+						"direction_min": [ 0, -180, -180 ]
+					},
+					"shapes": [
+						{
+							"type": "plane",
+							"description": "_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 20, 52 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 24, 52 ],
+							"rotation": [ 0, 90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 16, 52 ],
+							"rotation": [ 0, -90, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2_2_2",
+							"from": [ -2, -9, 2 ],
+							"to": [ 2, 0, 2 ],
+							"uv": [ 28, 52 ],
+							"rotation": [ 0, 180, 0 ]
+						},
+						{
+							"type": "plane",
+							"description": "_2_2",
+							"from": [ -2, -2, 0 ],
+							"to": [ 2, 2, 0 ],
+							"uv": [ 20, 48 ],
+							"rotation": [ -90, 0, 0 ]
+						}
+					],
+					"parts": [
+						{
+							"name": "ankle_",
+							"position": [ 0, -9, 0 ],
+							"bend": {
+								"offset": -1.5,
+								"size": 3,
+								"part": "lower",
+								"axis": [ "x", "y", "z" ]
+							},
+							"shapes": [
+								{
+									"type": "plane",
+									"description": "_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 20, 61 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 24, 61 ],
+									"rotation": [ 0, 90, 0 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 16, 61 ],
+									"rotation": [ 0, -90, 0 ]
+								},
+								{
+									"type": "plane",
+									"description": "_2_2_2_2",
+									"from": [ -2, -3, 2 ],
+									"to": [ 2, 0, 2 ],
+									"uv": [ 28, 61 ],
+									"rotation": [ 0, 180, 0 ]
+								},
+								{
+									"type": "block",
+									"description": "_2",
+									"from": [ -2, -1.5, -2 ],
+									"to": [ 2, -1.5, 2 ],
+									"uv": [ 24, 52 ],
+									"position": [ 0, -4.5, 0 ],
+									"rotation": [ 180, 0, 0 ]
+								}
+							]
+						},
+						{
+							"name": "New part (2)",
+							"texture": "pmcskin3d-steve.png",
+							"texture_size": [ 64, 64 ],
+							"texture_scale": 4,
+							"position": [ -0.4, -8.15143, -1.97194 ],
+							"rotation": [ 9.1, -90, 0 ],
+							"scale": [ 1.31743, 0.5, 1.33762 ],
+							"bend": {
+								"offset": 0.1,
+								"size": 28.8,
+								"part": "lower",
+								"axis": [ "x", "y", "z" ],
+								"angle": [ -22, 0, 0 ]
+							},
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ 0, -3.5, -2 ],
+									"to": [ 3, 4.5, -2 ],
+									"uv": [ 0, 24 ],
+									"3d": true
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

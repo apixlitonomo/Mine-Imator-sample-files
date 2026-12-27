@@ -1,0 +1,92 @@
+{
+	"name": "New model",
+	"texture": "Default texture.png",
+	"texture_size": [ 16, 16 ],
+	"parts": [
+		{
+			"name": "New part",
+			"position": [ 0, 0, 0 ],
+			"scale": [ 1, 0.4, 1 ],
+			"locked": true,
+			"bend": {
+				"offset": -0.1,
+				"size": 12.8,
+				"part": "right",
+				"axis": [ "y", "z" ],
+				"angle": [ -85, 0 ]
+			},
+			"shapes": [
+				{
+					"type": "plane",
+					"texture": "e86a7b07a44a7f3 (1).png",
+					"texture_size": [ 32, 32 ],
+					"from": [ -14, 5.5, -0.5 ],
+					"to": [ 14, 10.5, -0.5 ],
+					"uv": [ -1, 0 ],
+					"3d": true
+				}
+			]
+		},
+		{
+			"name": "New part (2)",
+			"position": [ -12.1, 0, 13.6 ],
+			"rotation": [ 0, 178.6, 0 ],
+			"scale": [ 1, 0.4, 1 ],
+			"locked": true,
+			"bend": {
+				"offset": -0.1,
+				"size": 12.8,
+				"part": "right",
+				"axis": [ "y", "z" ],
+				"angle": [ -85, 0 ]
+			},
+			"shapes": [
+				{
+					"type": "plane",
+					"texture": "e86a7b07a44a7f3 (1).png",
+					"texture_size": [ 32, 32 ],
+					"from": [ -14, 5.5, -0.5 ],
+					"to": [ 14, 10.5, -0.5 ],
+					"uv": [ -1, 0 ],
+					"3d": true
+				}
+			]
+		},
+		{
+			"name": "New part (3)",
+			"position": [ -15.00, 0, 13.6 ],
+			"rotation": [ 371.3, 213.5, 0 ],
+			"scale": [ 0.2, 0.4, 1 ],
+			"locked": true,
+			"bend": {
+				"offset": -3.8,
+				"size": 14.9,
+				"part": "right",
+				"axis": "z",
+				"angle": 25
+			},
+			"shapes": [
+				{
+					"type": "plane",
+					"texture": "e86a7b07a44a7f3 (1).png",
+					"texture_size": [ 32, 32 ],
+					"from": [ -14, 5.5, -0.5 ],
+					"to": [ 14, 10.5, -0.5 ],
+					"uv": [ -1, 0 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"texture": "e86a7b07a44a7f3 (1).png",
+					"texture_size": [ 32, 32 ],
+					"from": [ -14, 5.5, -0.5 ],
+					"to": [ 14, 10.5, -0.5 ],
+					"uv": [ -1, 0 ],
+					"position": [ -4.7, 0, 2.1 ],
+					"rotation": [ -28.3, 0, 0 ],
+					"3d": true
+				}
+			]
+		}
+	]
+}
