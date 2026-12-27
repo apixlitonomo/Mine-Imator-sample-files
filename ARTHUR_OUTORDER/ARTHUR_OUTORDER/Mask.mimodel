@@ -1,0 +1,980 @@
+{
+	"name": "Shy-Guy Mask",
+	"texture": "ShyGuy_Mask.png",
+	"texture_size": [ 64, 64 ],
+	"parts": [
+		{
+			"name": "Mask",
+			"texture": "ShyGuy_Mask.png",
+			"texture_size": [ 64, 64 ],
+			"position": [ 0, 0, 0 ],
+			"shapes": [
+				{
+					"type": "block",
+					"from": [ 7, -3, 3 ],
+					"to": [ 8, 3, 4 ],
+					"uv": [ 53, 17 ],
+					"scale": [ 0.5, 1, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -3, 7, 3 ],
+					"to": [ 3, 8, 4 ],
+					"uv": [ 29, 17 ],
+					"scale": [ 1, 0.5, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -3, -8, 3 ],
+					"to": [ 3, -7, 4 ],
+					"uv": [ 38, 20 ],
+					"scale": [ 1, 0.5, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -8, -3, 3 ],
+					"to": [ -7, 3, 4 ],
+					"uv": [ 24, 17 ],
+					"scale": [ 0.5, 1, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -3, -3, 7 ],
+					"to": [ 3, 3, 8 ],
+					"uv": [ 7, 14 ],
+					"scale": [ 1, 1, 0.5 ]
+				},
+				{
+					"type": "block",
+					"from": [ 3, -3, 7 ],
+					"to": [ 4, 3, 8 ],
+					"uv": [ 2, 20 ],
+					"scale": [ 1, 1, 0.5 ]
+				},
+				{
+					"type": "block",
+					"from": [ -4, -3, 7 ],
+					"to": [ -3, 3, 8 ],
+					"uv": [ 2, 12 ],
+					"scale": [ 1, 1, 0.5 ]
+				},
+				{
+					"type": "block",
+					"from": [ -3, -4, 7 ],
+					"to": [ 3, -3, 8 ],
+					"uv": [ 7, 22 ],
+					"scale": [ 1, 1, 0.5 ]
+				},
+				{
+					"type": "block",
+					"from": [ -3, 3, 7 ],
+					"to": [ 3, 4, 8 ],
+					"uv": [ 8, 11 ],
+					"scale": [ 1, 1, 0.5 ]
+				}
+			]
+		},
+		{
+			"name": "Belt",
+			"depth": -6,
+			"texture": "ShyGuy_Mask.png",
+			"texture_size": [ 64, 64 ],
+			"position": [ 0, 0, 0 ],
+			"bend": {
+				"offset": -0.5,
+				"size": 7,
+				"part": "back",
+				"axis": [ "x", "y", "z" ]
+			},
+			"shapes": [
+				{
+					"type": "block",
+					"from": [ 12.33333, -1, -4 ],
+					"to": [ 13.33333, 1, 3 ],
+					"uv": [ 47, 13 ],
+					"scale": [ 0.3, 1, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -13.33333, -1, -4 ],
+					"to": [ -12.33333, 1, 3 ],
+					"uv": [ 30, 13 ],
+					"scale": [ 0.3, 1, 1 ]
+				},
+				{
+					"type": "block",
+					"from": [ -4, -1, -13.33333 ],
+					"to": [ 4, 1, -12.33333 ],
+					"uv": [ 26, 3 ],
+					"scale": [ 1, 1, 0.3 ]
+				},
+				{
+					"type": "block",
+					"from": [ -2, -1, -14.16667 ],
+					"to": [ 2, 1, -13.16667 ],
+					"uv": [ 45, 3 ],
+					"scale": [ 1, 1, 0.3 ]
+				}
+			]
+		},
+		{
+			"name": "Face",
+			"position": [ 0, 0, 4 ],
+			"parts": [
+				{
+					"name": "Eyes",
+					"position": [ 0, -1, 0 ],
+					"parts": [
+						{
+							"name": "Left Eye",
+							"depth": -4,
+							"position": [ 2, 0, -0.05 ],
+							"bend": {
+								"offset": 0,
+								"part": "upper",
+								"axis": "z",
+								"direction_min": -28,
+								"direction_max": 28
+							},
+							"parts": [
+								{
+									"name": "Alpha",
+									"depth": -4,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z"
+									},
+									"shapes": [
+										{
+											"type": "block",
+											"color_alpha": 0.01,
+											"from": [ -2, 0, -0.5 ],
+											"to": [ 2, 6, 0.5 ],
+											"uv": [ 14, 2 ],
+											"scale": [ 0.5, 0.5, 0.125 ]
+										}
+									]
+								},
+								{
+									"name": "Left Borders",
+									"depth": -5,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"locked": true,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z"
+									},
+									"shapes": [
+										{
+											"type": "block",
+											"from": [ -2, 0, -0.5 ],
+											"to": [ 2, 6, 0.5 ],
+											"uv": [ 14, 2 ],
+											"scale": [ 0.5, 0.5, 0.125 ],
+											"invert": true
+										}
+									]
+								},
+								{
+									"name": "Left Shadow",
+									"depth": -6,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"locked": true,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z"
+									},
+									"shapes": [
+										{
+											"type": "plane",
+											"from": [ -2, 0, -0.05 ],
+											"to": [ 2, 6, -0.05 ],
+											"uv": [ 12, 24 ],
+											"scale": [ 0.5, 0.5, 1 ]
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Right Eye",
+							"depth": -4,
+							"position": [ -2.1, 0, -0.05 ],
+							"bend": {
+								"offset": 0,
+								"part": "upper",
+								"axis": "z",
+								"direction_min": -28,
+								"direction_max": 28
+							},
+							"parts": [
+								{
+									"name": "Alpha (2)",
+									"depth": -4,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z",
+										"invert": true
+									},
+									"shapes": [
+										{
+											"type": "block",
+											"color_alpha": 0.01,
+											"from": [ -2, 0, -0.5 ],
+											"to": [ 2, 6, 0.5 ],
+											"uv": [ 14, 2 ],
+											"scale": [ 0.5, 0.5, 0.125 ]
+										}
+									]
+								},
+								{
+									"name": "Right Borders",
+									"depth": -5,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"locked": true,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z",
+										"invert": true
+									},
+									"shapes": [
+										{
+											"type": "block",
+											"from": [ -2, 0, -0.5 ],
+											"to": [ 2, 6, 0.5 ],
+											"uv": [ 14, 2 ],
+											"scale": [ 0.5, 0.5, 0.125 ],
+											"invert": true
+										}
+									]
+								},
+								{
+									"name": "Right Shadow",
+									"depth": -6,
+									"position": [ 0, 0, 0 ],
+									"lock_bend": 0,
+									"locked": true,
+									"bend": {
+										"offset": 3,
+										"size": 0.5,
+										"inherit_bend": 1,
+										"part": "upper",
+										"axis": "z",
+										"invert": true
+									},
+									"shapes": [
+										{
+											"type": "plane",
+											"from": [ -2, 0, -0.05 ],
+											"to": [ 2, 6, -0.05 ],
+											"uv": [ 6, 24 ],
+											"scale": [ 0.5, 0.5, 1 ]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Brows Angry",
+					"position": [ 0, 2.13902, -0.04062 ],
+					"parts": [
+						{
+							"name": "Left",
+							"position": [ -2.13584, -0.21936, 0.05 ],
+							"scale": [ 1.3, 1.3, 1.3 ],
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -2, 0, 0 ],
+									"to": [ 2, 1, 0 ],
+									"uv": [ 19, 24 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 19.64078, -3.3766, 0 ],
+									"to": [ 21.64078, 2.6234, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, 9.69415 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 10.64835, 12.07657, 0 ],
+									"to": [ 11.64835, 16.07657, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -44.72844 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 18.1337, 3.73149, 0 ],
+									"to": [ 19.1337, 7.73149, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -5.64084 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 1, 0 ],
+									"to": [ 2, 2, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, -0.03162, 0 ],
+									"rotation": [ 0, 0, 1.08365 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 0.61027, 0 ],
+									"to": [ 2, 1.61027, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.02936, 0 ],
+									"rotation": [ 0, 0, 1.20181 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								}
+							]
+						},
+						{
+							"name": "Right",
+							"position": [ 2.03584, -0.21936, 0.05 ],
+							"rotation": [ 0, -180, 0 ],
+							"scale": [ 1.3, 1.3, 1.3 ],
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -2, 0, 0 ],
+									"to": [ 2, 1, 0 ],
+									"uv": [ 19, 24 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 19.64078, -3.3766, 0 ],
+									"to": [ 21.64078, 2.6234, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, 9.69415 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 10.64835, 12.07657, 0 ],
+									"to": [ 11.64835, 16.07657, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -44.72844 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 18.1337, 3.73149, 0 ],
+									"to": [ 19.1337, 7.73149, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -5.64084 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 1, 0 ],
+									"to": [ 2, 2, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, -0.03162, 0 ],
+									"rotation": [ 0, 0, 1.08365 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 0.61027, 0 ],
+									"to": [ 2, 1.61027, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.02936, 0 ],
+									"rotation": [ 0, 0, 1.20181 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Brows Neutral",
+					"position": [ 0, 2.23197, -0.04062 ],
+					"parts": [
+						{
+							"name": "Left (2)",
+							"position": [ -2.10035, -0.30778, 0.05 ],
+							"scale": [ 1.3, 1.3, 1.3 ],
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ 18.74216, -2.38205, 0 ],
+									"to": [ 20.74216, 2.61795, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ -0.03462, 0.16613, 0 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 10.13556, 12.07657, 0 ],
+									"to": [ 11.13556, 16.07657, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -44.72844 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 17.35343, 3.67198, 0 ],
+									"to": [ 18.35343, 7.67198, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -5.64084 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 0.61027, 0 ],
+									"to": [ 2, 1.61027, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.02936, 0 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -0.08464, 0 ],
+									"to": [ 2, 0.91536, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.03132, 0 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								}
+							]
+						},
+						{
+							"name": "Right (2)",
+							"position": [ 1.99965, -0.30778, 0.05 ],
+							"rotation": [ 0, -180, 0 ],
+							"scale": [ 1.3, 1.3, 1.3 ],
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ 18.74216, -2.38205, 0 ],
+									"to": [ 20.74216, 2.61795, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ -0.03462, 0.16613, 0 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 10.13556, 12.07657, 0 ],
+									"to": [ 11.13556, 16.07657, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -44.72844 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ 17.35343, 3.67198, 0 ],
+									"to": [ 18.35343, 7.67198, 0 ],
+									"uv": [ 19, 24 ],
+									"rotation": [ 0, 0, -5.64084 ],
+									"scale": [ 0.05, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, 0.61027, 0 ],
+									"to": [ 2, 1.61027, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.02936, 0 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -0.08464, 0 ],
+									"to": [ 2, 0.91536, 0 ],
+									"uv": [ 19, 24 ],
+									"position": [ 0, 0.03132, 0 ],
+									"scale": [ 0.5, 0.05, 1 ]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Mouth",
+					"position": [ -0.55, -2.5, 0 ],
+					"parts": [
+						{
+							"name": "Alpha Mouth",
+							"depth": -4,
+							"color_alpha": 0.01,
+							"position": [ 0, 0, -0.05 ],
+							"shapes": [
+								{
+									"type": "block",
+									"from": [ -1, -1, -0.5 ],
+									"to": [ 1, 1, 0.5 ],
+									"uv": [ 12, 32 ],
+									"scale": [ 0.5, 0.5, 0.125 ]
+								}
+							]
+						},
+						{
+							"name": "Mouth Border",
+							"depth": -5,
+							"position": [ 0, 0, -0.05 ],
+							"locked": true,
+							"shapes": [
+								{
+									"type": "block",
+									"from": [ -1, -1, -0.5 ],
+									"to": [ 1, 1, 0.5 ],
+									"uv": [ 12, 32 ],
+									"scale": [ 0.5, 0.5, 0.125 ],
+									"invert": true
+								}
+							]
+						},
+						{
+							"name": "Mouth Shadow",
+							"depth": -6,
+							"position": [ 0, 0, -0.05 ],
+							"locked": true,
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -1.00, -1, -0.05 ],
+									"to": [ 1, 1, -0.05 ],
+									"uv": [ 6, 31 ],
+									"scale": [ 0.5, 0.5, 1 ]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Lips [Pos. X/Y]",
+					"position": [ 0, -2, 0.01 ],
+					"show_position": 1,
+					"parts": [
+						{
+							"name": "Lips [Sc. X]",
+							"position": [ 0, 0, 0 ],
+							"parts": [
+								{
+									"name": "Bend ",
+									"position": [ 0, 0, 0 ],
+									"bend": {
+										"offset": 0,
+										"part": "upper",
+										"axis": "z"
+									},
+									"parts": [
+										{
+											"name": "Right Lip",
+											"texture": "ShyGuy_Mask.png",
+											"texture_size": [ 64, 64 ],
+											"position": [ 0, 0, 0 ],
+											"scale": [ 0.25, 1, 1 ],
+											"lock_bend": 0,
+											"bend": {
+												"offset": -0.5,
+												"size": 1,
+												"inherit_bend": 1,
+												"part": "left",
+												"axis": "z"
+											},
+											"shapes": [
+												{
+													"type": "plane",
+													"color_blend": "#F0E4E4",
+													"from": [ -1, -0.5, 0 ],
+													"to": [ 0, 0.5, 0 ],
+													"uv": [ 23, 27 ],
+													"scale": [ 1, 0.125, 1 ]
+												}
+											],
+											"parts": [
+												{
+													"name": "Right Lip (2)",
+													"position": [ -1, 0, 0 ],
+													"bend": {
+														"offset": -0.5,
+														"size": 1,
+														"inherit_bend": 1,
+														"part": "left",
+														"axis": "z"
+													},
+													"shapes": [
+														{
+															"type": "plane",
+															"color_blend": "#F0E4E4",
+															"from": [ -1, -0.5, 0 ],
+															"to": [ 0, 0.5, 0 ],
+															"uv": [ 23, 27 ],
+															"scale": [ 1, 0.125, 1 ]
+														}
+													],
+													"parts": [
+														{
+															"name": "Right Lip (3)",
+															"position": [ -1, 0, 0 ],
+															"bend": {
+																"offset": -0.5,
+																"size": 1,
+																"inherit_bend": 1,
+																"part": "left",
+																"axis": "z"
+															},
+															"shapes": [
+																{
+																	"type": "plane",
+																	"color_blend": "#F0E4E4",
+																	"from": [ -1, -0.5, 0 ],
+																	"to": [ 0, 0.5, 0 ],
+																	"uv": [ 23, 27 ],
+																	"scale": [ 1, 0.125, 1 ]
+																}
+															],
+															"parts": [
+																{
+																	"name": "Right Lip (4)",
+																	"position": [ -1, 0, 0 ],
+																	"bend": {
+																		"offset": -0.5,
+																		"size": 1,
+																		"inherit_bend": 1,
+																		"part": "left",
+																		"axis": "z"
+																	},
+																	"shapes": [
+																		{
+																			"type": "plane",
+																			"color_blend": "#F0E4E4",
+																			"from": [ -1, -0.5, 0 ],
+																			"to": [ 0, 0.5, 0 ],
+																			"uv": [ 23, 27 ],
+																			"scale": [ 1, 0.125, 1 ]
+																		}
+																	],
+																	"parts": [
+																		{
+																			"name": "Right Lip (5)",
+																			"position": [ -1, 0, 0 ],
+																			"bend": {
+																				"offset": -0.5,
+																				"size": 1,
+																				"inherit_bend": 1,
+																				"part": "left",
+																				"axis": "z"
+																			},
+																			"shapes": [
+																				{
+																					"type": "plane",
+																					"color_blend": "#F0E4E4",
+																					"from": [ -1, -0.5, 0 ],
+																					"to": [ 0, 0.5, 0 ],
+																					"uv": [ 23, 27 ],
+																					"scale": [ 1, 0.125, 1 ]
+																				}
+																			],
+																			"parts": [
+																				{
+																					"name": "Right Lip (6)",
+																					"position": [ -1, 0, 0 ],
+																					"bend": {
+																						"offset": -0.5,
+																						"size": 1,
+																						"inherit_bend": 1,
+																						"part": "left",
+																						"axis": "z"
+																					},
+																					"shapes": [
+																						{
+																							"type": "plane",
+																							"color_blend": "#F0E4E4",
+																							"from": [ -1, -0.5, 0 ],
+																							"to": [ 0, 0.5, 0 ],
+																							"uv": [ 23, 27 ],
+																							"scale": [ 1, 0.125, 1 ]
+																						}
+																					],
+																					"parts": [
+																						{
+																							"name": "Right Lip (7)",
+																							"position": [ -1, 0, 0 ],
+																							"bend": {
+																								"offset": -0.5,
+																								"size": 1,
+																								"inherit_bend": 1,
+																								"part": "left",
+																								"axis": "z"
+																							},
+																							"shapes": [
+																								{
+																									"type": "plane",
+																									"color_blend": "#F0E4E4",
+																									"from": [ -1, -0.5, 0 ],
+																									"to": [ 0, 0.5, 0 ],
+																									"uv": [ 23, 27 ],
+																									"scale": [ 1, 0.125, 1 ]
+																								}
+																							],
+																							"parts": [
+																								{
+																									"name": "Right Lip (8)",
+																									"position": [ -1, 0, 0 ],
+																									"bend": {
+																										"offset": -0.5,
+																										"size": 1,
+																										"inherit_bend": 1,
+																										"part": "left",
+																										"axis": "z"
+																									},
+																									"shapes": [
+																										{
+																											"type": "plane",
+																											"color_blend": "#F0E4E4",
+																											"from": [ -1, -0.5, 0 ],
+																											"to": [ 0, 0.5, 0 ],
+																											"uv": [ 23, 27 ],
+																											"scale": [ 1, 0.125, 1 ]
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										},
+										{
+											"name": "Left Lip",
+											"texture": "ShyGuy_Mask.png",
+											"texture_size": [ 64, 64 ],
+											"position": [ 0, 0, 0 ],
+											"scale": [ 0.25, 1, 1 ],
+											"lock_bend": 0,
+											"bend": {
+												"offset": 0.5,
+												"size": 1,
+												"inherit_bend": 1,
+												"part": "right",
+												"axis": "z",
+												"invert": true
+											},
+											"shapes": [
+												{
+													"type": "plane",
+													"color_blend": "#F0E4E4",
+													"from": [ 0, -0.5, 0 ],
+													"to": [ 1, 0.5, 0 ],
+													"uv": [ 23, 27 ],
+													"scale": [ 1, 0.125, 1 ]
+												}
+											],
+											"parts": [
+												{
+													"name": "Left Lip (2)",
+													"position": [ 1, 0, 0 ],
+													"bend": {
+														"offset": 0.5,
+														"size": 1,
+														"inherit_bend": 1,
+														"part": "right",
+														"axis": "z",
+														"invert": true
+													},
+													"shapes": [
+														{
+															"type": "plane",
+															"color_blend": "#F0E4E4",
+															"from": [ 0, -0.5, 0 ],
+															"to": [ 1, 0.5, 0 ],
+															"uv": [ 23, 27 ],
+															"scale": [ 1, 0.125, 1 ]
+														}
+													],
+													"parts": [
+														{
+															"name": "Left Lip (3)",
+															"position": [ 1, 0, 0 ],
+															"bend": {
+																"offset": 0.5,
+																"size": 1,
+																"inherit_bend": 1,
+																"part": "right",
+																"axis": "z",
+																"invert": true
+															},
+															"shapes": [
+																{
+																	"type": "plane",
+																	"color_blend": "#F0E4E4",
+																	"from": [ 0, -0.5, 0 ],
+																	"to": [ 1, 0.5, 0 ],
+																	"uv": [ 23, 27 ],
+																	"scale": [ 1, 0.125, 1 ]
+																}
+															],
+															"parts": [
+																{
+																	"name": "Left Lip (4)",
+																	"position": [ 1, 0, 0 ],
+																	"bend": {
+																		"offset": 0.5,
+																		"size": 1,
+																		"inherit_bend": 1,
+																		"part": "right",
+																		"axis": "z",
+																		"invert": true
+																	},
+																	"shapes": [
+																		{
+																			"type": "plane",
+																			"color_blend": "#F0E4E4",
+																			"from": [ 0, -0.5, 0 ],
+																			"to": [ 1, 0.5, 0 ],
+																			"uv": [ 23, 27 ],
+																			"scale": [ 1, 0.125, 1 ]
+																		}
+																	],
+																	"parts": [
+																		{
+																			"name": "Left Lip (5)",
+																			"position": [ 1, 0, 0 ],
+																			"bend": {
+																				"offset": 0.5,
+																				"size": 1,
+																				"inherit_bend": 1,
+																				"part": "right",
+																				"axis": "z",
+																				"invert": true
+																			},
+																			"shapes": [
+																				{
+																					"type": "plane",
+																					"color_blend": "#F0E4E4",
+																					"from": [ 0, -0.5, 0 ],
+																					"to": [ 1, 0.5, 0 ],
+																					"uv": [ 23, 27 ],
+																					"scale": [ 1, 0.125, 1 ]
+																				}
+																			],
+																			"parts": [
+																				{
+																					"name": "Left Lip (6)",
+																					"position": [ 1, 0, 0 ],
+																					"bend": {
+																						"offset": 0.5,
+																						"size": 1,
+																						"inherit_bend": 1,
+																						"part": "right",
+																						"axis": "z",
+																						"invert": true
+																					},
+																					"shapes": [
+																						{
+																							"type": "plane",
+																							"color_blend": "#F0E4E4",
+																							"from": [ 0, -0.5, 0 ],
+																							"to": [ 1, 0.5, 0 ],
+																							"uv": [ 23, 27 ],
+																							"scale": [ 1, 0.125, 1 ]
+																						}
+																					],
+																					"parts": [
+																						{
+																							"name": "Left Lip (7)",
+																							"position": [ 1, 0, 0 ],
+																							"bend": {
+																								"offset": 0.5,
+																								"size": 1,
+																								"inherit_bend": 1,
+																								"part": "right",
+																								"axis": "z",
+																								"invert": true
+																							},
+																							"shapes": [
+																								{
+																									"type": "plane",
+																									"color_blend": "#F0E4E4",
+																									"from": [ 0, -0.5, 0 ],
+																									"to": [ 1, 0.5, 0 ],
+																									"uv": [ 23, 27 ],
+																									"scale": [ 1, 0.125, 1 ]
+																								}
+																							],
+																							"parts": [
+																								{
+																									"name": "Left Lip (8)",
+																									"position": [ 1, 0, 0 ],
+																									"bend": {
+																										"offset": 0.5,
+																										"size": 1,
+																										"inherit_bend": 1,
+																										"part": "right",
+																										"axis": "z",
+																										"invert": true
+																									},
+																									"shapes": [
+																										{
+																											"type": "plane",
+																											"color_blend": "#F0E4E4",
+																											"from": [ 0, -0.5, 0 ],
+																											"to": [ 1, 0.5, 0 ],
+																											"uv": [ 23, 27 ],
+																											"scale": [ 1, 0.125, 1 ]
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

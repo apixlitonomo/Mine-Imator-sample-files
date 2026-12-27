@@ -1,0 +1,300 @@
+{
+	"name": "PnT V2",
+	"texture": "Default texture.png",
+	"texture_size": [ 64, 64 ],
+	"parts": [
+		{
+			"name": "Penis",
+			"position": [ 0, 0, 0 ],
+			"rotation": [ 90, 0, 0 ],
+			"bend": {
+				"part": "lower",
+				"axis": [ "x", "y", "z" ],
+				"direction": [ "both", "both", "both" ],
+				"invert": [ 0, 0, 0 ],
+				"angle": [ 0, 0, 0 ],
+				"offset": 0
+			},
+			"parts": [
+				{
+					"name": "_",
+					"position": [ 0, 0, 0 ],
+					"bend": {
+						"part": "upper",
+						"axis": [ "x", "y", "z" ],
+						"direction": [ "both", "both", "both" ],
+						"invert": [ 0, 0, 0 ],
+						"angle": [ 0, 0, 0 ],
+						"offset": 0.3744
+					},
+					"parts": [
+						{
+							"name": "__",
+							"position": [ 0, 0.3744, 0 ],
+							"bend": {
+								"part": "upper",
+								"axis": [ "x", "y", "z" ],
+								"direction": [ "both", "both", "both" ],
+								"invert": [ 0, 0, 0 ],
+								"angle": [ 0, 0, 0 ],
+								"offset": 0.3744
+							},
+							"parts": [
+								{
+									"name": "___",
+									"position": [ 0, 0.3744, 0 ],
+									"bend": {
+										"part": "upper",
+										"axis": [ "x", "y", "z" ],
+										"direction": [ "both", "both", "both" ],
+										"invert": [ 0, 0, 0 ],
+										"angle": [ 0, 0, 0 ],
+										"offset": 0.3744
+									},
+									"parts": [
+										{
+											"name": "____",
+											"position": [ 0, 0.3744, 0 ],
+											"bend": {
+												"part": "upper",
+												"axis": [ "x", "y", "z" ],
+												"direction": [ "both", "both", "both" ],
+												"invert": [ 0, 0, 0 ],
+												"angle": [ 0, 0, 0 ],
+												"offset": 0.3744
+											},
+											"parts": [
+												{
+													"name": "_____",
+													"position": [ 0, 0.3744, 0 ],
+													"bend": {
+														"part": "upper",
+														"axis": [ "x", "y", "z" ],
+														"direction": [ "both", "both", "both" ],
+														"invert": [ 0, 0, 0 ],
+														"angle": [ 0, 0, 0 ],
+														"offset": 0.3744
+													},
+													"parts": [
+														{
+															"name": "______",
+															"position": [ 0, 0.3744, 0 ],
+															"bend": {
+																"part": "upper",
+																"axis": [ "x", "y", "z" ],
+																"direction": [ "both", "both", "both" ],
+																"invert": [ 0, 0, 0 ],
+																"angle": [ 0, 0, 0 ],
+																"offset": 0.3744
+															},
+															"parts": [
+																{
+																	"name": "_______",
+																	"position": [ 0, 0.3744, 0 ],
+																	"bend": {
+																		"part": "upper",
+																		"axis": [ "x", "y", "z" ],
+																		"direction": [ "both", "both", "both" ],
+																		"invert": [ 0, 0, 0 ],
+																		"angle": [ 0, 0, 0 ],
+																		"offset": 0.3744
+																	},
+																	"parts": [
+																		{
+																			"name": "________",
+																			"position": [ 0, 0.3744, 0 ],
+																			"bend": {
+																				"part": "upper",
+																				"axis": [ "x", "y", "z" ],
+																				"direction": [ "both", "both", "both" ],
+																				"invert": [ 0, 0, 0 ],
+																				"angle": [ 0, 0, 0 ],
+																				"offset": 0.3744
+																			},
+																			"parts": [
+																				{
+																					"name": "_________",
+																					"position": [ 0, 0.3744, 0 ],
+																					"bend": {
+																						"part": "upper",
+																						"axis": [ "x", "y", "z" ],
+																						"direction": [ "both", "both", "both" ],
+																						"invert": [ 0, 0, 0 ],
+																						"angle": [ 0, 0, 0 ],
+																						"offset": 0.3744
+																					},
+																					"parts": [
+																						{
+																							"name": "__________",
+																							"position": [ 0, 0.3744, 0 ],
+																							"bend": {
+																								"part": "upper",
+																								"axis": [ "x", "y", "z" ],
+																								"direction": [ "both", "both", "both" ],
+																								"invert": [ 0, 0, 0 ],
+																								"angle": [ 0, 0, 0 ],
+																								"offset": 0.3744
+																							},
+																							"parts": [
+																								{
+																									"name": "___________",
+																									"position": [ 0, 0.3744, 0 ],
+																									"bend": {
+																										"part": "upper",
+																										"axis": [ "x", "y", "z" ],
+																										"direction": [ "both", "both", "both" ],
+																										"invert": [ 0, 0, 0 ],
+																										"angle": [ 0, 0, 0 ],
+																										"offset": 0.3744
+																									},
+																									"parts": [
+																										{
+																											"name": "____________",
+																											"position": [ 0, 0.3744, 0 ],
+																											"bend": {
+																												"part": "upper",
+																												"axis": [ "x", "y", "z" ],
+																												"direction": [ "both", "both", "both" ],
+																												"invert": [ 0, 0, 0 ],
+																												"angle": [ 0, 0, 0 ],
+																												"offset": 0.3744
+																											},
+																											"parts": [
+																												{
+																													"name": "_____________",
+																													"position": [ 0, 0.3744, 0 ],
+																													"bend": {
+																														"part": "upper",
+																														"axis": [ "x", "y", "z" ],
+																														"direction": [ "both", "both", "both" ],
+																														"invert": [ 0, 0, 0 ],
+																														"angle": [ 0, 0, 0 ],
+																														"offset": 0.3744
+																													},
+																													"parts": [
+																														{
+																															"name": "______________",
+																															"position": [ 0, 0.3744, 0 ],
+																															"bend": {
+																																"part": "upper",
+																																"axis": [ "x", "y", "z" ],
+																																"direction": [ "both", "both", "both" ],
+																																"invert": [ 0, 0, 0 ],
+																																"angle": [ 0, 0, 0 ],
+																																"offset": 0.3744
+																															},
+																															"parts": [
+																																{
+																																	"name": "_______________",
+																																	"position": [ 0, 0.3744, 0 ],
+																																	"bend": {
+																																		"part": "upper",
+																																		"axis": [ "x", "y", "z" ],
+																																		"direction": [ "both", "both", "both" ],
+																																		"invert": [ 0, 0, 0 ],
+																																		"angle": [ 0, 0, 0 ],
+																																		"offset": 0.3744
+																																	},
+																																	"parts": [
+																																		{
+																																			"name": "________________",
+																																			"position": [ 0, 0.3744, 0 ],
+																																			"bend": {
+																																				"part": "upper",
+																																				"axis": [ "x", "y", "z" ],
+																																				"direction": [ "both", "both", "both" ],
+																																				"invert": [ 0, 0, 0 ],
+																																				"angle": [ 0, 0, 0 ],
+																																				"offset": 0.3744
+																																			},
+																																			"parts": [
+																																				{
+																																					"name": "_________________",
+																																					"position": [ 0, 0.3744, 0 ],
+																																					"bend": {
+																																						"part": "upper",
+																																						"axis": [ "x", "y", "z" ],
+																																						"direction": [ "both", "both", "both" ],
+																																						"invert": [ 0, 0, 0 ],
+																																						"angle": [ 0, 0, 0 ],
+																																						"offset": 0.3744
+																																					},
+																																					"parts": [
+																																						{
+																																							"name": "__________________",
+																																							"position": [ 0, 0.3744, 0 ],
+																																							"bend": {
+																																								"part": "upper",
+																																								"axis": [ "x", "y", "z" ],
+																																								"direction": [ "both", "both", "both" ],
+																																								"invert": [ 0, 0, 0 ],
+																																								"angle": [ 0, 0, 0 ],
+																																								"offset": 0.3744
+																																							},
+																																							"parts": [
+																																								{
+																																									"name": "___________________",
+																																									"position": [ 0, 0.3744, 0 ],
+																																									"bend": {
+																																										"part": "upper",
+																																										"axis": [ "x", "y", "z" ],
+																																										"direction": [ "both", "both", "both" ],
+																																										"invert": [ 0, 0, 0 ],
+																																										"angle": [ 0, 0, 0 ],
+																																										"offset": 0.3744
+																																									},
+																																									"parts": [
+																																										{
+																																											"name": "____________________",
+																																											"position": [ 0, 0.3744, 0 ],
+																																											"bend": {
+																																												"part": "upper",
+																																												"axis": [ "x", "y", "z" ],
+																																												"direction": [ "both", "both", "both" ],
+																																												"invert": [ 0, 0, 0 ],
+																																												"angle": [ 0, 0, 0 ],
+																																												"offset": 0.3744
+																																											}
+																																										}
+																																									]
+																																								}
+																																							]
+																																						}
+																																					]
+																																				}
+																																			]
+																																		}
+																																	]
+																																}
+																															]
+																														}
+																													]
+																												}
+																											]
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
